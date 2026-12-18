@@ -1,14 +1,5 @@
-American Revolution 1.0.0 - first release
+American Revolution 1.0.1 - the rifle barrel fix
 
-War of Rights becomes the American Revolutionary War (1775-1781): Britain, its German auxiliaries and the Loyalists (CSA slot) against the Continental Army, militia and the French (USA slot).
+- Fixed: aiming the Pattern 1776 rifle or the German jaeger rifle, you could see the ground through the back of the barrel. The breech end is now closed.
 
-- Uniforms for every regiment, each in its own documented dress and dated variants, built on the game's own 1776 event kit: British line, grenadiers, light infantry, 17th Light Dragoons and Royal Artillery; Hessians and Ansbachers; Loyalists; Continentals, militia, riflemen and the French.
-- Winter: period watch coats and blanket coats for both armies.
-- Period arms: muskets and rifles (the Ferguson rifle on the carbine), pistols and swords, aimed and checked.
-- Artillery: the guns as 1770s pieces with period carriages and sights.
-- Horses: 1770s saddles, housings and holster caps.
-- Colours: regimental and national colours for every regiment that carries them.
-- Interface: logos, menu art and loading screens, rank icons, portraits, weapon cards and item names, and the 13-star scoreboard flag.
-- Onslaught and Skirmish: period survivors and texts (map names stay the same).
-
-Client-side only: you can join normal servers, and other players see the vanilla game.
+Built for the War of Rights patch of December 16, 2026 (Steam build 27440814).
